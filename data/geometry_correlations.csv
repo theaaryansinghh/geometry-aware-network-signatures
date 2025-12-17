@@ -1,0 +1,9 @@
+,is_hyperbolic
+is_hyperbolic,1.0
+mean_closeness,0.9992838842409782
+avg_clustering,0.9927419666552887
+transitivity,0.9805666338470519
+assortativity,-0.9908762009406444
+diameter,-0.997775985589926
+avg_shortest_path,-0.9989318353769843
+mean_betweenness,-0.9989318353769848
